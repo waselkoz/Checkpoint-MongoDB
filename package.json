@@ -4,7 +4,7 @@
   "description": "",
   "main": "checkpoint.js",
   "scripts": {
-    "start": "node checkpoint.js"
+    "start": "node --env-file=.env checkpoint.js"
   },
   "keywords": [],
   "author": "",
