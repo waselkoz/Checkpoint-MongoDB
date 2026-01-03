@@ -1,0 +1,15 @@
+{
+  "name": "mongo_checkpoint",
+  "version": "1.0.0",
+  "description": "",
+  "main": "checkpoint.js",
+  "scripts": {
+    "start": "node checkpoint.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "mongodb": "^6.14.0"
+  }
+}
